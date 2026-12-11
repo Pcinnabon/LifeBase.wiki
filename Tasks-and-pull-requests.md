@@ -1,3 +1,5 @@
+# Задачи и PR
+
 Как в проекте ведутся задачи и как изменения попадают в `main`. Правила для Claude — в [CLAUDE.md](https://github.com/Pcinnabon/LifeBase/blob/main/CLAUDE.md), раздел «Task tracking».
 
 ## Где что лежит

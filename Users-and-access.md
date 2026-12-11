@@ -1,3 +1,5 @@
+# Пользователи и доступ
+
 Как управлять пользователями портала. Пока это делается скриптом `scripts/manage_users.py`; админ-панель на сайте — в [беклоге](https://github.com/Pcinnabon/LifeBase/issues?q=is%3Aissue+label%3Abacklog).
 
 ## Кто может зарегистрироваться
