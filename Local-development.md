@@ -57,6 +57,16 @@ npm --prefix web run dev
 .\.venv\Scripts\python.exe scripts\manage_users.py allow <ваш email>
 ```
 
+## Демо-данные
+
+Чтобы не заполнять списки руками, загрузите выдуманные данные из `seed/`: три демо-человека, два списка фильмов, метки и оценки. Демо-люди войти не могут (у них нет Google), поэтому сначала один раз войдите сами, а потом добавьте свой аккаунт во все демо-списки:
+
+```powershell
+.\.venv\Scripts\python.exe scripts\load_demo.py --member <ваш email>
+```
+
+Повторно загрузить нельзя (скрипт откажется), на сервере скрипт не работает. Чтобы начать с чистой базы, удалите файл `data\lifebase.db` и снова примените миграции.
+
 ## Репетиция сервера в Docker
 
 Нужен запущенный Docker Desktop и файл `.env.docker` (не в Git) с `APP_ENV=production`, `PUBLIC_URL=https://localhost`, `CADDY_HSTS_MAX_AGE=0` и `COMPOSE_FILE=docker-compose.yml;deploy/compose.https.yml`.
