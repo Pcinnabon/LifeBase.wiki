@@ -1,5 +1,18 @@
 # LifeBase wiki
 
-Guides and explanations for LifeBase. Pages are being added.
+**English.** Plain-language guides for the author of [LifeBase](https://github.com/Pcinnabon/LifeBase), written in Russian. The technical documentation, in English, lives in the repository: [docs/ARCHITECTURE.md](https://github.com/Pcinnabon/LifeBase/blob/main/docs/ARCHITECTURE.md) and [docs/OPERATIONS.md](https://github.com/Pcinnabon/LifeBase/blob/main/docs/OPERATIONS.md).
 
-Technical documentation lives in the repository: [docs/ARCHITECTURE.md](https://github.com/Pcinnabon/LifeBase/blob/main/docs/ARCHITECTURE.md).
+**Русский.** Объяснения и инструкции простым языком. Источник правды по технике — документация в репозитории (`docs/`, на английском); здесь — то же самое понятными словами и пошаговые инструкции.
+
+## Разделы
+
+- [[Справочник технологий|Справочник-технологий]] — что используется в проекте и зачем.
+
+**Инструкции**
+- [[Локальная разработка|Локальная-разработка]] — запуск и проверка на своём компьютере.
+- [[Релиз и откат|Релиз-и-откат]] — как выкатить новую версию и вернуть старую.
+- [[Бэкапы и восстановление|Бэкапы-и-восстановление]] — как защищены данные и как их вернуть.
+- [[Пользователи и доступ|Пользователи-и-доступ]] — регистрация, отключение, удаление.
+- [[Задачи и PR|Задачи-и-PR]] — где задачи, доска и как изменения попадают в `main`.
+
+> Wiki публичная: здесь нет адресов сервера, домена, секретов и личных данных. Вместо них — заглушки вроде `<сервер>`.
