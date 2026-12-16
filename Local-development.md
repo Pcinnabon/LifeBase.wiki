@@ -48,6 +48,7 @@ npm --prefix web run dev
 | Тесты бэкенда с покрытием (как в CI) | `.\.venv\Scripts\python.exe -m pytest backend --cov --cov-config=backend/pyproject.toml` |
 | Тесты сайта | `npm --prefix web test` |
 | Тесты сайта с покрытием | `npm --prefix web run coverage` |
+| Сайт в браузере WebKit, как на iPhone (один раз перед первым запуском: `npx --prefix web playwright install webkit`) | `npm --prefix web run e2e` |
 | Сборка сайта | `npm --prefix web run build` |
 
 ## Тестовый вход без Google
