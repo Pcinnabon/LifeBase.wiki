@@ -50,6 +50,8 @@ npm --prefix web run dev
 | Тесты сайта с покрытием | `npm --prefix web run coverage` |
 | Сайт в браузере WebKit, как на iPhone (один раз перед первым запуском: `npx --prefix web playwright install webkit`) | `npm --prefix web run e2e` |
 | Сборка сайта | `npm --prefix web run build` |
+| Бюджет размера сборки (после сборки) | `npm --prefix web run size` |
+| Дизайн-токены в CSS и Kotlin (после правки `design/tokens.json`) | `npm --prefix web run tokens:generate` |
 
 ## Тестовый вход без Google
 
