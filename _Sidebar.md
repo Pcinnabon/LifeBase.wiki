@@ -9,6 +9,7 @@
 - [[Бэкапы и восстановление|Backups-and-restore]]
 - [[Пользователи и доступ|Users-and-access]]
 - [[Задачи и PR|Tasks-and-pull-requests]]
+- [[Два агента|Two-agents]]
 
 **Документация (EN)**
 - [ARCHITECTURE.md](https://github.com/Pcinnabon/LifeBase/blob/main/docs/ARCHITECTURE.md)
