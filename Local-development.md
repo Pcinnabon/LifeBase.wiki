@@ -52,6 +52,8 @@ npm --prefix web run dev
 | Сборка сайта | `npm --prefix web run build` |
 | Бюджет размера сборки (после сборки) | `npm --prefix web run size` |
 | Дизайн-токены в CSS и Kotlin (после правки `design/tokens.json`) | `npm --prefix web run tokens:generate` |
+| Обновить иконки после изменения `design/logo.svg` | `npm --prefix web run icons:generate` |
+| Проверить совпадение иконок с исходником | `npm --prefix web run icons:check` |
 | Витрина дизайн-системы (откройте http://localhost:5174) | `npm --prefix web run showcase` |
 | Скриншоты витрины, как в CI (нужен запущенный Docker Desktop) | `npm --prefix web run showcase:docker` |
 | Новые эталонные скриншоты после задуманного изменения дизайна | `npm --prefix web run showcase:update` |
