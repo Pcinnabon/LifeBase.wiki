@@ -6,7 +6,7 @@
 
 | Что | Где |
 |---|---|
-| План по этапам | [AGENTS.md](https://github.com/Pcinnabon/LifeBase/blob/main/AGENTS.md), раздел «Roadmap» |
+| Текущий этап и шаг | [ROADMAP.md](https://github.com/Pcinnabon/LifeBase/blob/main/ROADMAP.md) в ветке `main` |
 | Задачи, баги, беклог | [Issues](https://github.com/Pcinnabon/LifeBase/issues) |
 | Доска | [Projects → LifeBase](https://github.com/orgs/Pcinnabon/projects/1) |
 | Этапы с прогрессом | [Milestones](https://github.com/Pcinnabon/LifeBase/milestones) |
@@ -28,6 +28,10 @@
 | `needs: author` | Ждёт решения или действия автора |
 
 ## Как изменение попадает в main
+
+В начале сессии агент получает свежую версию `origin/main` и читает из неё текущий шаг. Если папка занята другой сессией, агент оставляет её на прежней ветке и создаёт для новой задачи отдельную рабочую папку Git (worktree). Исправления по открытому PR остаются в его ветке.
+
+Для шага с макетами в итоговый PR входят согласованные макеты, их проверки и переход к следующему шагу в `ROADMAP.md`. Промежуточные правки и обслуживание инструментов текущий шаг не меняют.
 
 1. Когда агент начинает работу, задача переезжает на доске в колонку In Progress и назначается на вас.
 1. Под задачу создаётся ветка: `feat/...`, `fix/...`, `chore/...` или `docs/...`.
