@@ -1,6 +1,6 @@
 # Задачи и PR
 
-Как в проекте ведутся задачи и как изменения попадают в `main`. Правила для агентов (Claude Code и Codex) — в [AGENTS.md](https://github.com/Pcinnabon/LifeBase/blob/main/AGENTS.md), раздел «Task tracking».
+Как в проекте ведутся задачи и как изменения попадают в `main`. Правила для агентов (Claude Code и Codex) — в навыках [github-issues](https://github.com/Pcinnabon/LifeBase/blob/main/.agents/skills/github-issues/SKILL.md) (задачи) и [pr-flow](https://github.com/Pcinnabon/LifeBase/blob/main/.agents/skills/pr-flow/SKILL.md) (ветки и PR).
 
 ## Где что лежит
 
