@@ -118,6 +118,12 @@ npm --prefix web run mockups:check
 .\.venv\Scripts\python.exe scripts\load_demo.py --member <ваш email>
 ```
 
+Выдуманные месяцы трат для раздела «Траты» загружает отдельный скрипт, аккаунт должен уже существовать:
+
+```powershell
+.\.venv\Scripts\python.exe scripts\load_demo_expenses.py <ваш email>
+```
+
 Повторно загрузить нельзя (скрипт откажется), на сервере скрипт не работает. Чтобы начать с чистой базы, удалите файл `data\lifebase.db` и снова примените миграции.
 
 ## Данные TMDB
