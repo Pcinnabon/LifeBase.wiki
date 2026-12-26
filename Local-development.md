@@ -124,6 +124,12 @@ npm --prefix web run mockups:check
 .\.venv\Scripts\python.exe scripts\load_demo_expenses.py <ваш email>
 ```
 
+Выдуманный дом для раздела «Дом и кухня» (остатки, рецепты, меню на неделю):
+
+```powershell
+.\.venv\Scripts\python.exe scripts\load_demo_storage.py <ваш email>
+```
+
 Повторно загрузить нельзя (скрипт откажется), на сервере скрипт не работает. Чтобы начать с чистой базы, удалите файл `data\lifebase.db` и снова примените миграции.
 
 ## Данные TMDB
